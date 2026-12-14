@@ -29,6 +29,7 @@ Next.js exports the production website to `out/`. Generated output, `.next/` and
 
 ## Where to edit
 
+- `app/ContactSection.js` and `app/contact.js`: personal contact section and shared contact details.
 - `app/ProjectDetails.js` and `app/projectPitches.js`: six-part project pitches, proposed milestones and project-specific contact links.
 - `app/ProjectOverview.js`: status groups, one-sentence project summaries and visual cards.
 - `app/page.js`: profile copy, project stories and the work-in-progress chapter, project links and the expandable evidence-review notes.
@@ -63,3 +64,5 @@ NEXT_PUBLIC_BASE_PATH=/viet-profile NEXT_PUBLIC_SITE_AUDIENCE=public npm run ver
 ```
 
 The base path is applied to Next.js assets, project images and research links. Public exports omit private-preview labels. Without those environment variables, builds retain the root path and private-review wording used by the separate ChatGPT Site. The no-index metadata remains in place while portfolio content continues to be reviewed.
+
+Personal contact details and the orchid-growing note are documented in `docs/personal-contact.md`. Orchid photographs will use Kelvin’s own supplied images.

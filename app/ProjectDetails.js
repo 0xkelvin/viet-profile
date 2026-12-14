@@ -1,8 +1,9 @@
+import { contact } from './contact';
 import { sitePath } from './publishing';
 import { projectPitches } from './projectPitches';
 const external = { target: '_blank', rel: 'noopener noreferrer' };
-const email = 'kelvinx.mai@gmail.com';
-const whatsapp = '6590852748';
+const email = contact.email;
+const whatsapp = contact.whatsapp.number;
 const sections = [['what', 'What you do'], ['team', 'Team'], ['traction', 'Traction'], ['insight', 'Unique Insights'], ['market', 'Market Size'], ['ask', 'The Ask']];
 function PitchVisual({ project }) {
   if (project.theme === 'english') return <div className="pitch-practice-art" role="img" aria-label="Concept illustration of returning to English practice"><span>A note to myself</span><strong>Keep<br/><em>practising.</em></strong><i aria-hidden="true"/><small>Concept illustration</small></div>;
