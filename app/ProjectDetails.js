@@ -1,3 +1,4 @@
+import { sitePath } from './publishing';
 import { projectPitches } from './projectPitches';
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const email = 'kelvinx.mai@gmail.com';
@@ -7,7 +8,7 @@ function PitchVisual({ project }) {
   if (project.theme === 'english') return <div className="pitch-practice-art" role="img" aria-label="Concept illustration of returning to English practice"><span>A note to myself</span><strong>Keep<br/><em>practising.</em></strong><i aria-hidden="true"/><small>Concept illustration</small></div>;
   if (project.theme === 'rewind') return <div className="pitch-evidence-art" role="img" aria-label="Conceptual workflow: Rewind provides selected evidence; Dot generates recaps and follow-ups"><div><span>Veea Rewind</span><strong>Find<br/>evidence.</strong><p>Screen history · on-device OCR</p></div><div className="pitch-evidence-connector">Selected evidence</div><div><span>ChatGPT Dot</span><strong>Make<br/>sense of it.</strong><p>Grounded recaps & follow-ups</p></div><small>Conceptual workflow</small></div>;
   if (project.theme === 'camera') return <div className="pitch-camera-art" role="img" aria-label="Concept illustration connecting a camera lens to written context"><div className="overview-lens" aria-hidden="true"/><strong>Vision<br/><em>into words.</em></strong><small>Concept illustration</small></div>;
-  if (project.theme === 'uart') return <figure className="pitch-ui"><img src="/images/uart-online.png" width="2740" height="1902" alt="UART Online interface with serial connection controls and a received-data log" loading="lazy"/><figcaption>Project UI · from the public repository</figcaption></figure>;
+  if (project.theme === 'uart') return <figure className="pitch-ui"><img src={sitePath('/images/uart-online.png')} width="2740" height="1902" alt="UART Online interface with serial connection controls and a received-data log" loading="lazy"/><figcaption>Project UI · from the public repository</figcaption></figure>;
   if (project.theme === 'neo') return <div className="pitch-network-art" role="img" aria-label="Conceptual workflow from Mac over an IT-approved LAN to Windows workstations, QA and test benches"><strong>My Mac</strong><i aria-hidden="true"/><span>IT-approved LAN<small>Portable Neo Client</small></span><i aria-hidden="true"/><div><b>Workstations</b><b>QA</b><b>Test benches</b></div><p>Windows PCs kept off the internet</p><small>Conceptual workflow</small></div>;
   return <div className="pitch-engineering-art" role="img" aria-label="Proposed workflow connecting a board revision to firmware, tests and hardware debugging"><span>One board revision.</span><strong>Trace. Build.<br/><em>Test. Debug.</em></strong><div><b>Design inputs</b><b>Firmware</b><b>Bench evidence</b></div><small>Proposed workflow</small></div>;
 }
@@ -21,7 +22,7 @@ function ProjectPitch({ project }) {
       <div className="pitch-title-row"><h2 id={project.id + '-title'}>{project.title}<br/><em>{project.emphasis}</em></h2><a className="pitch-back" href="#projects">All projects</a></div>
       <nav className="pitch-nav" aria-label={project.name + ' sections'}>{sections.map(([id,label])=><a key={id} href={'#' + project.id + '-' + id}>{label}</a>)}</nav>
       <div className="pitch-overview-row">
-        <section id={project.id + '-what'} className="pitch-what" aria-labelledby={project.id + '-what-title'}><h3 id={project.id + '-what-title'}>What you do</h3><p className="pitch-description">{project.what.join(' ')}</p><div className="pitch-example"><span>Example</span><p>{project.example}</p></div>{project.link&&<a className="pitch-source" href={project.link.href} {...(project.link.internal?{}:external)}>{project.link.label}</a>}</section>
+        <section id={project.id + '-what'} className="pitch-what" aria-labelledby={project.id + '-what-title'}><h3 id={project.id + '-what-title'}>What you do</h3><p className="pitch-description">{project.what.join(' ')}</p><div className="pitch-example"><span>Example</span><p>{project.example}</p></div>{project.link&&<a className="pitch-source" href={project.link.internal ? sitePath(project.link.href) : project.link.href} {...(project.link.internal?{}:external)}>{project.link.label}</a>}</section>
         <div className="pitch-visual"><PitchVisual project={project}/></div>
       </div>
       <div className="pitch-proof-row">
