@@ -4,6 +4,7 @@ export default function ContactSection() {
   const channels = [
     { label: 'WhatsApp', value: contact.whatsapp.display, href: `https://wa.me/${contact.whatsapp.number}`, action: 'Message me', external: true },
     { label: 'Email', value: contact.email, href: `mailto:${contact.email}`, action: 'Send me an email' },
+    { label: 'LinkedIn', value: contact.linkedin.display, href: contact.linkedin.href, action: 'View my professional profile', external: true },
     { label: 'GitHub', value: contact.github.display, href: contact.github.href, action: 'Explore my repositories', external: true },
     { label: 'Zalo', value: contact.zalo.display, href: contact.zalo.href, action: 'Connect on Zalo', external: true },
   ];
