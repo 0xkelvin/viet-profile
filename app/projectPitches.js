@@ -4,7 +4,7 @@ export const projectPitches = [
     title: 'Less putting it off.', emphasis: 'More practising.',
     what: ['I built Veea English to make my English practice more consistent.', 'It gives me a dedicated place to return to practice and shape a tool around my own needs.'],
     example: 'When I want to make time for English, I have an app of my own to come back to.',
-    team: 'I’m Kelvin (Viet Mai), an embedded systems engineer and the builder of Veea English. I know the problem personally: wanting to improve my English was easier than making room for regular practice.',
+    team: 'I’m Viet Mai, an embedded systems engineer and the builder of Veea English. I know the problem personally: wanting to improve my English was easier than making room for regular practice.',
     progress: ['Built a personal English-practice app.', 'Finished project, as confirmed by me.'],
     insight: 'For me, the friction starts before practice begins: making room for it. I want the tool to fit the habit I’m trying to build.',
     insightLabel: 'A personal learning',

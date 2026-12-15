@@ -14,7 +14,7 @@ function PitchVisual({ project }) {
   return <div className="pitch-engineering-art" role="img" aria-label="Proposed workflow connecting a board revision to firmware, tests and hardware debugging"><span>One board revision.</span><strong>Trace. Build.<br/><em>Test. Debug.</em></strong><div><b>Design inputs</b><b>Firmware</b><b>Bench evidence</b></div><small>Proposed workflow</small></div>;
 }
 function ProjectPitch({ project }) {
-  const message = `Hi Kelvin, I’m interested in discussing funding for ${project.name}. Can we talk about the funding amount, scope and next milestones?`;
+  const message = `Hi Viet Mai, I’m interested in discussing funding for ${project.name}. Can we talk about the funding amount, scope and next milestones?`;
   const emailHref = `mailto:${email}?subject=${encodeURIComponent('Funding discussion: ' + project.name)}&body=${encodeURIComponent(message)}`;
   const whatsappHref = `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`;
   return <article id={project.id} className={'pitch-project pitch-' + project.theme} aria-labelledby={project.id + '-title'}>

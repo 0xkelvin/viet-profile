@@ -1,6 +1,6 @@
 # UART Online — portfolio source note
 
-Reviewed on 12 December 2026. Kelvin identifies this as a finished project.
+Reviewed on 12 December 2026. Viet Mai identifies this as a finished project.
 
 Repository: https://github.com/0xkelvin/webuart/tree/main
 Reviewed main revision: 63f15723b50e2d0a10a96a4879f93569e1eeafed

@@ -1,4 +1,4 @@
-// Contact details supplied by Kelvin for his public portfolio.
+// Contact details supplied by Viet Mai for his public portfolio.
 export const contact = {
   email: 'kelvinx.mai@gmail.com',
   whatsapp: { display: '+65 9085 2748', number: '6590852748' },

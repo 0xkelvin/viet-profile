@@ -1,10 +1,10 @@
-# Kelvin — personal portfolio
+# Viet Mai — personal portfolio
 
-A Next.js portfolio for Kelvin (Viet Mai), built around the headline **Solving my own problems.**
+A Next.js portfolio for Viet Mai, built around the headline **Solving my own problems.**
 
-The source repository is public at https://github.com/0xkelvin/viet-profile, as authorized by Kelvin.
+The source repository is public at https://github.com/0xkelvin/viet-profile, as authorized by Viet Mai.
 
-GitHub Pages target: https://0xkelvin.github.io/viet-profile/ . Kelvin approved public GitHub Pages publication on 14 December 2026. The GitHub Actions workflow builds and deploys pushes to `main` after Pages is enabled with **GitHub Actions** as the source in repository settings.
+GitHub Pages target: https://0xkelvin.github.io/viet-profile/ . Viet Mai approved public GitHub Pages publication on 14 December 2026. The GitHub Actions workflow builds and deploys pushes to `main` after Pages is enabled with **GitHub Actions** as the source in repository settings.
 
 The separate ChatGPT Site remains owner-only: https://kelvin-viet-mai.kelvinx-mai.chatgpt.site . Public GitHub repository access and Pages publication do not change that Site’s audience. The intended custom domain is vietmq.com; it is not connected by this project.
 
@@ -48,7 +48,7 @@ After a meaningful website change, build the static export and review the affect
 
 No social profile changes, posts, public launch or domain changes are part of this repository setup. We will continue reviewing and refining the website before a separate public-launch decision.
 
-The project overview status split is confirmed by Kelvin; see `docs/project-overview.md` for image provenance and status boundaries.
+The project overview status split is confirmed by Viet Mai; see `docs/project-overview.md` for image provenance and status boundaries.
 
 The project details follow the requested six-part pitch structure; `docs/project-pitches.md` records the content and contact boundaries. Market Size sections are deliberately blank.
 
@@ -65,4 +65,4 @@ NEXT_PUBLIC_BASE_PATH=/viet-profile NEXT_PUBLIC_SITE_AUDIENCE=public npm run ver
 
 The base path is applied to Next.js assets, project images and research links. Public exports omit private-preview labels. Without those environment variables, builds retain the root path and private-review wording used by the separate ChatGPT Site. The no-index metadata remains in place while portfolio content continues to be reviewed.
 
-Personal contact details and the orchid-growing note are documented in `docs/personal-contact.md`. Orchid photographs will use Kelvin’s own supplied images.
+Personal contact details and the orchid-growing note are documented in `docs/personal-contact.md`. Orchid photographs will use Viet Mai’s own supplied images.

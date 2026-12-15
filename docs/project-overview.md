@@ -1,6 +1,6 @@
 # Project overview redesign
 
-Kelvin confirmed the status split on 12 December 2026: Neo Control and AI-Native Embedded & Hardware Engineering are ongoing; Veea English, Veea Rewind + Dot, Veea AI LLM Camera and UART Online are finished. Finished camera work remains a prototype, not a production-release claim. No live English App Store launch is claimed.
+Viet Mai confirmed the status split on 12 December 2026: Neo Control and AI-Native Embedded & Hardware Engineering are ongoing; Veea English, Veea Rewind + Dot, Veea AI LLM Camera and UART Online are finished. Finished camera work remains a prototype, not a production-release claim. No live English App Store launch is claimed.
 
 The overview uses separate Finished and Ongoing groups, visible status labels, one-sentence descriptions and links to each detailed story. No status depends on color alone.
 
