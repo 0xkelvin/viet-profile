@@ -1,7 +1,7 @@
 import { sitePath } from './publishing';
 const finished = [
   { id: 'english', name: 'Veea English', kind: 'English practice app', description: 'An app I built to make English practice a consistent habit.', visual: 'english', caption: 'Concept illustration' },
-  { id: 'rewind', name: 'Veea Rewind + Dot', kind: 'Screen history + AI', description: 'Rewind finds selected screen-history evidence; Dot turns it into recaps and follow-ups.', visual: 'rewind', caption: 'Conceptual workflow' },
+  { id: 'rewind', name: 'Veea Rewind', kind: 'Screen history + AI', description: 'Give your preferred AI assistant context from your day, using selected evidence from Rewind.', visual: 'rewind', caption: 'Conceptual workflow' },
   { id: 'camera', name: 'Veea AI LLM Camera', kind: 'Camera prototype', description: 'A camera prototype designed to turn moments I care about into useful written updates.', visual: 'camera', caption: 'Concept illustration' },
   { id: 'uart-online', name: 'UART Online', kind: 'Browser serial terminal', description: 'Read device logs and send serial commands from a browser.', visual: 'uart', caption: 'Project UI · from the public repository' },
 ];
@@ -11,7 +11,7 @@ const ongoing = [
 ];
 function Visual({ type }) {
   if (type === 'english') return <div className="overview-practice"><span>Make time.</span><strong>Keep<br/><em>practising.</em></strong><i /></div>;
-  if (type === 'rewind') return <div className="overview-evidence"><div><span>Rewind</span><i/><i/><i/><b>Selected evidence</b></div><div><span>Dot</span><strong>✳</strong><b>Recaps & follow-ups</b></div></div>;
+  if (type === 'rewind') return <div className="overview-evidence"><div><span>Rewind</span><i/><i/><i/><b>Selected evidence</b></div><div><span>Your AI assistant</span><strong>✳</strong><b>Duet · Dot · Gemini</b></div></div>;
   if (type === 'camera') return <div className="overview-camera-art"><div className="overview-lens"/><span>Vision into words.</span></div>;
   if (type === 'uart') return <img className="overview-screenshot" src={sitePath('/images/uart-online.png')} width="2740" height="1902" alt="" loading="lazy" />;
   if (type === 'neo') return <div className="overview-network"><span>My Mac</span><i/><span className="overview-lan">Approved LAN</span><i/><span>Windows tools</span></div>;

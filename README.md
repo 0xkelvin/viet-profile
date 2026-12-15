@@ -42,7 +42,9 @@ The indexing preferences do not provide access control. The private Site audienc
 
 ## Ongoing review
 
-The project chapters are Veea English, Veea Rewind + ChatGPT Dot, Veea AI LLM Camera, Neo Control and UART Online, plus **AI-Native Embedded & Hardware Engineering**, clearly marked as work in progress. The private `/research/embedded-ai/` route contains a dated competitor map and proposed validation plan; its source note is `docs/embedded-ai-direction.md`. Source notes and verification boundaries are kept in the page's **Copy & evidence** section. Update those notes alongside factual copy changes. Keep prototypes, product direction and verified current behavior distinct.
+Veea Rewind now uses the positioning “Connect Veea once. Give your preferred AI assistant a memory of your day.” The story separates Rewind’s selected screen-history evidence from the assistant-generated recap. Dot is the existing connection described by Viet Mai; Duet and Gemini are the expansion direction, with integration validation still required.
+
+The project chapters are Veea English, Veea Rewind, Veea AI LLM Camera, Neo Control and UART Online, plus **AI-Native Embedded & Hardware Engineering**, clearly marked as work in progress. The private `/research/embedded-ai/` route contains a dated competitor map and proposed validation plan; its source note is `docs/embedded-ai-direction.md`. Source notes and verification boundaries are kept in the page's **Copy & evidence** section. Update those notes alongside factual copy changes. Keep prototypes, product direction and verified current behavior distinct.
 
 After a meaningful website change, build the static export and review the affected page. Deployment currently uses the existing Sites project and its explicit private publishing flow. A GitHub commit alone does not deploy this Site. Preserve the existing Site ID and owner-only audience.
 
